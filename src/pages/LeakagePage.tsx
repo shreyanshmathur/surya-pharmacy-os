@@ -81,7 +81,7 @@ export default function LeakagePage({ medicines, onSelectMedicine }: Props) {
       <div>
         <h1 style={{ fontFamily: "var(--font-display)", fontSize: 24, fontWeight: 800, letterSpacing: "-0.03em", color: "var(--text-primary)", lineHeight: 1.15 }}>Prescription Leakage View</h1>
         <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-body)", fontSize: 13, marginTop: 6 }}>
-          Medicines frequently prescribed but purchased outside Surya Hospitals pharmacy
+          Medicines frequently prescribed but purchased outside General Healthcare pharmacy
         </p>
       </div>
 
@@ -90,9 +90,9 @@ export default function LeakagePage({ medicines, onSelectMedicine }: Props) {
         <div className="flex items-start gap-2">
           <TrendingDown size={18} className="text-amber-600 mt-0.5 shrink-0" />
           <div>
-            <p className="text-sm font-semibold text-amber-800">Why this matters for Surya</p>
+            <p className="text-sm font-semibold text-amber-800">Why this matters</p>
             <p className="text-sm text-amber-700 mt-1">
-              Surya's current pharmacy retention is approximately 50–60%, meaning nearly half of all prescriptions written by Surya doctors are filled outside the hospital.
+              General Healthcare's current pharmacy retention is approximately 50–60%, meaning nearly half of all prescriptions written by healthcare providers are filled outside the hospital.
               This view shows the gap between true clinical demand (prescriptions) and actual pharmacy sales.
               <strong> Sales data alone will understate true demand</strong> — leading to under-stocking and missed revenue.
               The forecasting engine uses both prescription and sales data to correct for this bias.
@@ -106,7 +106,7 @@ export default function LeakagePage({ medicines, onSelectMedicine }: Props) {
         <div className="bg-red-50 border border-red-200 rounded-xl p-4">
           <p className="text-xs text-red-600 font-medium">Est. Monthly Revenue Leakage</p>
           <p className="text-2xl font-bold text-red-700 mt-1">{formatINR(totalLeakage)}</p>
-          <p className="text-xs text-red-500">Prescriptions not filled at Surya</p>
+          <p className="text-xs text-red-500">Prescriptions not filled in-house</p>
         </div>
         <div className="bg-amber-50 border border-amber-200 rounded-xl p-4">
           <p className="text-xs text-amber-600 font-medium">Avg Pharmacy Conversion</p>
@@ -139,7 +139,7 @@ export default function LeakagePage({ medicines, onSelectMedicine }: Props) {
               <Tooltip contentStyle={{ fontSize: 11 }} />
               <Legend wrapperStyle={{ fontSize: 11 }} />
               <Bar dataKey="rx" fill="#3b82f6" name="Prescribed (true demand)" />
-              <Bar dataKey="sold" fill="#10b981" name="Sold at Surya" />
+              <Bar dataKey="sold" fill="#10b981" name="Sold In-House" />
             </BarChart>
           </ResponsiveContainer>
         </Card>
@@ -147,7 +147,7 @@ export default function LeakagePage({ medicines, onSelectMedicine }: Props) {
         {/* Doctor Conversion */}
         <Card className="p-4">
           <h3 className="text-sm font-semibold text-slate-800 mb-1">Doctor-wise Pharmacy Conversion Rate</h3>
-          <p className="text-xs text-slate-400 mb-3">% of prescriptions filled at Surya pharmacy</p>
+          <p className="text-xs text-slate-400 mb-3">% of prescriptions filled at the hospital pharmacy</p>
           <ResponsiveContainer width="100%" height={240}>
             <BarChart data={doctorLeakage} layout="vertical">
               <CartesianGrid strokeDasharray="3 3" stroke="#f1f5f9" />
@@ -175,7 +175,7 @@ export default function LeakagePage({ medicines, onSelectMedicine }: Props) {
               <tr>
                 <th className="text-left py-3 px-3 text-slate-500 font-semibold">Category</th>
                 <th className="text-center py-3 px-2 text-slate-500 font-semibold">Prescribed (30d)</th>
-                <th className="text-center py-3 px-2 text-slate-500 font-semibold">Sold at Surya</th>
+                <th className="text-center py-3 px-2 text-slate-500 font-semibold">Sold In-House</th>
                 <th className="text-center py-3 px-2 text-slate-500 font-semibold">Units Leaked</th>
                 <th className="text-center py-3 px-2 text-slate-500 font-semibold">Conversion Rate</th>
                 <th className="text-center py-3 px-2 text-slate-500 font-semibold">Revenue Leakage</th>

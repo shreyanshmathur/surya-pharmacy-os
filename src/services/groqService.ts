@@ -70,7 +70,7 @@ function buildPrompt(medicines: ClassifiedMedicine[]): string {
   const classA = medicines.filter(m => m.abcClass === 'A').length;
   const classAZ = medicines.filter(m => m.combinedClass === 'AZ').length;
 
-  return `You are a hospital pharmacy operations analyst. Generate an executive-level inventory summary for Surya Hospitals pharmacy (pediatric and maternity focus). Use Indian rupees and be direct, data-driven, and actionable.
+  return `You are a hospital pharmacy operations analyst. Generate an executive-level inventory summary for General Healthcare pharmacy (pediatric and maternity focus). Use Indian rupees and be direct, data-driven, and actionable.
 
 PHARMACY DATA SUMMARY (mock anonymized data):
 - Total medicines tracked: ${medicines.length}
@@ -141,7 +141,7 @@ function buildTaskPrompt(medicines: ClassifiedMedicine[]): string {
     .slice(0, 3)
     .map(m => `${m.name} (${Math.round(m.prescriptionToSaleConversion * 100)}% capture)`);
 
-  return `Hospital pharmacy operations AI for Surya Hospitals (pediatric & maternity). Generate exactly 8 specific daily action tasks for the pharmacy manager today.
+  return `Hospital pharmacy operations AI for General Healthcare (pediatric & maternity). Generate exactly 8 specific daily action tasks for the pharmacy manager today.
 
 CURRENT STATUS:
 - Critical stock-outs: ${critical.join('; ') || 'None'}
@@ -308,7 +308,7 @@ function buildChatContext(medicines: ClassifiedMedicine[]): string {
   ).sort((a, b) => b[1] - a[1]).slice(0, 5)
    .map(([s, v]) => `  • ${s}: ₹${v.toLocaleString('en-IN')}`);
 
-  return `You are the AI Copilot for Surya Hospitals pharmacy (pediatric & maternity focus).
+  return `You are the AI Copilot for General Healthcare pharmacy (pediatric & maternity focus).
 You have real-time access to the pharmacy inventory data below. Be specific, use exact medicine names and ₹ values.
 Answer concisely (3–6 sentences) unless the user asks for a list or detailed breakdown.
 

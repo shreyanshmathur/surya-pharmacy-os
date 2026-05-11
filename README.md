@@ -1,6 +1,6 @@
-# Surya Pharmacy Forecasting Cockpit
+# General Healthcare Pharmacy Forecasting Cockpit
 
-**A proof-of-concept executive-ready pharmacy inventory forecasting application for Surya Hospitals.**
+**A proof-of-concept executive-ready pharmacy inventory forecasting application for General Healthcare.**
 
 > ⚠️ This application uses **mock, anonymized data only**. No real patient data is used.
 

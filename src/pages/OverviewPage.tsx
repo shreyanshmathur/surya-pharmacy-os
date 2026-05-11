@@ -160,7 +160,7 @@ export default function OverviewPage({ medicines, onSelectMedicine }: Props) {
             Executive Overview
           </h1>
           <p className="text-sm mt-1.5" style={{ color: 'var(--text-muted)', fontFamily: 'var(--font-body)' }}>
-            Surya Hospitals Pharmacy · {medicines.length} medicines tracked
+            General Healthcare Pharmacy · {medicines.length} medicines tracked
           </p>
         </div>
         <div className="flex items-center gap-2 mt-1">
