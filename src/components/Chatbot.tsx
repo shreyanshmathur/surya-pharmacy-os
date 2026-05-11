@@ -14,7 +14,7 @@ const SUGGESTIONS = [
 
 const WELCOME: ChatMessage = {
   role: 'assistant',
-  content: `Hello! I'm your Pharmacy Copilot for Surya Hospitals. I have real-time access to all 110 medicines in your inventory.\n\nAsk me anything — reorder priorities, expiry risks, supplier consolidation, prescription leakage, or a CMO-ready briefing.`,
+  content: `Hello! I'm your Pharmacy Copilot for General Healthcare. I have real-time access to all 110 medicines in your inventory.\n\nAsk me anything — reorder priorities, expiry risks, supplier consolidation, prescription leakage, or a CMO-ready briefing.`,
 };
 
 interface Props {

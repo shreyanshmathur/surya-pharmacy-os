@@ -22,7 +22,7 @@ export function exportToExcel(medicines: ClassifiedMedicine[], aiSummary?: AISum
   }, 0);
 
   const dashData = [
-    ['SURYA HOSPITALS PHARMACY — EXECUTIVE DASHBOARD', ''],
+    ['GENERAL HEALTHCARE PHARMACY — EXECUTIVE DASHBOARD', ''],
     [`Report Date: ${today}`, ''],
     ['Mock Data PoC — not for clinical use', ''],
     ['', ''],
@@ -152,6 +152,6 @@ export function exportToExcel(medicines: ClassifiedMedicine[], aiSummary?: AISum
   XLSX.utils.book_append_sheet(wb, wsClass, 'Classification');
 
   // ── Download ──────────────────────────────────────────────────────────────
-  const filename = `SuryaPharmacy_Report_${new Date().toISOString().split('T')[0]}.xlsx`;
+  const filename = `GeneralHealthcarePharmacy_Report_${new Date().toISOString().split('T')[0]}.xlsx`;
   XLSX.writeFile(wb, filename);
 }

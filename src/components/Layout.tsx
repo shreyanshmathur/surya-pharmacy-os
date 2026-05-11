@@ -44,7 +44,7 @@ export default function Layout({ currentPage, onNavigate, children }: LayoutProp
         </div>
         <div>
           <div className="font-display text-white text-sm font-bold tracking-tight leading-none" style={{ fontFamily: 'var(--font-display)' }}>
-            Surya OS
+            General Healthcare OS
           </div>
           <div className="text-xs mt-0.5" style={{ color: 'rgba(148,163,184,0.7)', fontFamily: 'var(--font-body)' }}>
             Pharmacy Intelligence
@@ -91,7 +91,7 @@ export default function Layout({ currentPage, onNavigate, children }: LayoutProp
         {/* Mock badge */}
         <div className="mx-1 p-2.5 rounded-lg" style={{ background: 'rgba(245,158,11,0.08)', border: '1px solid rgba(245,158,11,0.2)', borderRadius: 8 }}>
           <p className="text-xs" style={{ color: 'rgba(252,211,77,0.7)', fontFamily: 'var(--font-body)' }}>
-            ⚠ Mock data PoC · Surya Hospitals
+            ⚠ Mock data PoC · General Healthcare
           </p>
         </div>
       </div>
@@ -131,7 +131,7 @@ export default function Layout({ currentPage, onNavigate, children }: LayoutProp
           {/* Breadcrumb */}
           <div className="hidden md:flex items-center gap-2 text-xs" style={{ color: 'var(--text-muted)', fontFamily: 'var(--font-body)' }}>
             <BarChart3 size={12} />
-            <span>Surya Hospitals · Pediatric & Maternity</span>
+            <span>General Healthcare · Pediatric & Maternity</span>
             <span style={{ color: 'var(--border-strong)' }}>·</span>
             <span style={{ color: 'var(--text-secondary)' }}>
               {navItems.find(n => n.id === currentPage)?.label ?? 'Medicine Detail'}
